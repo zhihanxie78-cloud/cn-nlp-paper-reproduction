@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.1（2026-08-14）
+
+- Changed：**泛化定位**——从"中文 NLP 论文实验复现"扩展为**不限于领域的论文实验复现**，
+  适用边界改为量级约束（单机可训、中小数据规模、无大规模预训练依赖），SKILL.md 全面改写；
+- Changed：skill 与仓库更名 `cn-nlp-paper-reproduction` → `paper-experiment-reproduction`
+  （旧仓库 URL 自动跳转）；
+- Changed：内嵌项目从"参考实现"降级定位为**参考实现案例**，新增"换一篇论文怎么用"指引
+  （复制骨架、重走 8 阶段门）；
+- Changed：QUICK_PROMPTS.md 泛化，新增非 NLP 领域示例提示词；
+- Changed：坑位清单拆分为"通用坑位"与"案例专属坑位"两层。
+
 ## v1.0（2026-08-14）
 
 - Added：SKILL.md 主体（定位、绝对原则、8 个阶段门、坑位清单、100 分验收 Rubric）；
