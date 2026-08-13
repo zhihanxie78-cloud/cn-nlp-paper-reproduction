@@ -1,0 +1,48 @@
+# ::id s1
+# ::snt 红色的花很漂亮
+# ::tok 红色 的 花 很 漂亮
+# ::pos JJ DEC NN AD JJ
+# ::alignments x 4-4 x1 2-2 x2 0-0
+(x / beautiful-01
+   :arg0 (x1 / flower
+            :mod (x2 / red)))
+
+# ::id s2
+# ::snt 开车的走了
+# ::tok 开车 的 走 了
+# ::pos VV DEC VV AS
+# ::alignments z 2-3 d 0-0
+(z / walk-01
+   :arg0 (p / person
+            :arg0-of (d / drive-01)))
+
+# ::id s3
+# ::snt 这本书是他写的
+# ::tok 这 本 书 是 他 写 的
+# ::pos DT M NN VC PN VV DEC
+# ::alignments x1 0-2 x2 4-4 x3 5-5 d 6-6
+(x / write-01
+   :arg1 (x1 / book
+            :mod (s / this))
+   :arg0 (x2 / he)
+   :aspect (d / 的-01))
+
+# ::id s4
+# ::snt 他什么时候走的？
+# ::tok 他 什 么 时 候 走 的
+# ::pos PN DT DT NT NT VV DEC
+# ::alignments x 0-0 z 5-5
+(z / walk-01
+   :arg0 (x / he)
+   :time (t / when))
+
+# ::id s5
+# ::snt 开车的喜欢跳舞的
+# ::tok 开车 的 喜欢 跳舞 的
+# ::pos VV DEC VV VV DEC
+# ::alignments z 2-3 d1 0-0 d3 4-4
+(z / like-01
+   :arg0 (p1 / person
+            :arg0-of (d1 / drive-01))
+   :arg1 (p2 / person
+            :arg0-of (d3 / dance-01)))

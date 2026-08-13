@@ -1,0 +1,6 @@
+{"id": "s1#de1", "words": ["红色", "的", "花", "很", "漂亮"], "poss": ["JJ", "DEC", "NN", "AD", "JJ"], "de": 1, "label": 0, "sense": 1, "signals": ["no_mark"]}
+{"id": "s2#de1", "words": ["开车", "的", "走", "了"], "poss": ["VV", "DEC", "VV", "AS"], "de": 1, "label": 1, "sense": 3, "signals": ["inserted_head"]}
+{"id": "s3#de6", "words": ["这", "本", "书", "是", "他", "写", "的"], "poss": ["DT", "M", "NN", "VC", "PN", "VV", "DEC"], "de": 6, "label": 1, "sense": 4, "signals": ["de_concept"]}
+{"id": "s4#de6", "words": ["他", "什", "么", "时", "候", "走", "的"], "poss": ["PN", "DT", "DT", "NT", "NT", "VV", "DEC"], "de": 6, "label": 0, "sense": 2, "signals": ["no_mark"]}
+{"id": "s5#de1", "words": ["开车", "的", "喜欢", "跳舞", "的"], "poss": ["VV", "DEC", "VV", "VV", "DEC"], "de": 1, "label": 1, "sense": 3, "signals": ["inserted_head"]}
+{"id": "s5#de4", "words": ["开车", "的", "喜欢", "跳舞", "的"], "poss": ["VV", "DEC", "VV", "VV", "DEC"], "de": 4, "label": 1, "sense": 3, "signals": ["inserted_head"]}
